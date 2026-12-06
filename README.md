@@ -115,6 +115,7 @@ Funciona em **plantas de piso**. Escolha uma das rotinas:
 | 3 | Aparelho direto para Coletor | Liga a saída de um aparelho sanitário diretamente ao coletor, também com junção Y a 45°. |
 | 4 | Ligações Hidráulica | Alinha as peças de água fria selecionadas, cria os pontos de consumo e as prumadas, monta o ramal com tês e cria o registro geral (de gaveta) e os registros de pressão, com a opção de escolher o lado do registro. |
 | 5 | Ligações Ventilação | Seleciona a coluna de ventilação (tubo vertical) e desenha o traçado clicando pontos na planta (ESC para concluir). A rota é ajustada a múltiplos de 45° e sobe em direção à coluna com **1%** de declive, criando ramais nos cruzamentos com os tubos de esgoto. |
+| 6 | Configurar Tubos Selecionados | Altera a inclinação de tubos de esgoto selecionados seguindo o critério de se diâm. <= 100 mm a inclinação deve ser de 2%, senão 1%. |
 
 Valores padrão (editáveis nas constantes de cada arquivo): declive de esgoto **2%**, declive de ventilação **1%**, altura mínima do ramal de ventilação **300 mm**.
 
