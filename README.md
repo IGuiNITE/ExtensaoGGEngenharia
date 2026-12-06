@@ -159,6 +159,21 @@ Recalcula corte e aterro depois de você ajustar o terreno manualmente (inserind
 
 O JSON original e a geometria do Revit **não são modificados** por este comando.
 
+### Estrutural
+
+#### Armações automáticas
+
+Arma elementos estruturais automaticamente com base em critérios do usuário:
+
+**1. Vigas**
+- Reserva de espaço.
+
+**2. Pilares**
+- Reserva de espaço.
+
+**3. Estacas**
+- Reserva de espaço.
+
 ---
 
 ## Pré-requisitos do modelo
