@@ -16,6 +16,7 @@ Contribuidor: **Antigravity (Google DeepMind)** — apoio em desenvolvimento, au
   - [Arquitetura](#arquitetura)
   - [Hidrossanitário](#hidrossanitário)
   - [Topografia](#topografia)
+  - [Estrutural](#estrutural)
 - [Pré-requisitos do modelo](#pré-requisitos-do-modelo)
 - [Estrutura do projeto](#estrutura-do-projeto)
 - [Configuração](#configuração)
@@ -158,6 +159,8 @@ Recalcula corte e aterro depois de você ajustar o terreno manualmente (inserind
 4. Grava uma linha no **CSV da sessão**. Se não houve mudança desde a última medição, o CSV não recebe linha duplicada.
 
 O JSON original e a geometria do Revit **não são modificados** por este comando.
+
+---
 
 ### Estrutural
 
