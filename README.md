@@ -1,3 +1,4 @@
+
 # GG Engenharia — Extensão pyRevit
 
 Extensão para o [pyRevit](https://github.com/pyrevitlabs/pyRevit) que automatiza tarefas repetitivas de **arquitetura**, **instalações hidrossanitárias** e **topografia** no Autodesk Revit: cotas de paredes, anotação de tubos, conexões de esgoto, água fria e ventilação, cálculo hidráulico e talude de terrenos.
@@ -33,10 +34,11 @@ A extensão cria a aba **GG** na faixa de opções do Revit, com três painéis:
 |---|---|---|
 | **Arquitetura** | Cotar Lote Auto | Cota várias paredes selecionadas de uma só vez |
 | **Hidrossanitário** | Anotar Tubos | Anota tubos de esgoto (setas, inclinação, UHC, coluna) e água fria (cotas + diâmetro) |
-| | Conectar Tubos | Cria as ligações de esgoto, água fria e ventilação (5 rotinas) |
+| | Conectar Tubos | Cria e edita as ligações de esgoto, água fria e ventilação (6 rotinas) |
 | | Cálculos Hidráulicos | Calcula vazão, velocidade, perdas de carga e pressão em cada tubo de água fria |
 | **Topografia** | Gerar talude automático | Gera o talude de um platô sobre o terreno natural e registra as cotas originais |
 | | Ajuste de Toposolid por pontos | Recalcula corte e aterro após ajustes manuais no terreno |
+| **Estrutural** | Armações Automáticas | Cria e edita as amações de elementos estruturais (3 rotinas) |
 
 Os botões com mais de uma rotina (Anotar, Conectar, Cálculos) abrem um menu para escolher a opção.
 
