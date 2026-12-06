@@ -3,6 +3,7 @@
 Extensão para o [pyRevit](https://github.com/pyrevitlabs/pyRevit) que automatiza tarefas repetitivas de **arquitetura**, **instalações hidrossanitárias** e **topografia** no Autodesk Revit: cotas de paredes, anotação de tubos, conexões de esgoto, água fria e ventilação, cálculo hidráulico e talude de terrenos.
 
 Autor: **Guilherme Geraldo da Silva**
+Contribuidor: **Antigravity (Google DeepMind)** — apoio em desenvolvimento, auditoria e documentação
 
 ---
 
@@ -55,7 +56,7 @@ Os botões com mais de uma rotina (Anotar, Conectar, Cálculos) abrem um menu pa
 
    ```bash
    cd "C:\Revit\Plugins"
-   git clone https://github.com/<seu-usuario>/<seu-repositorio>.git GG.extension
+   git clone https://github.com/IGuiNITE/ExtensaoGGEngenharia.git GG.extension
    ```
 
 3. No Revit, abra **pyRevit → Settings → Custom Extension Directories** e adicione a pasta **que contém** `GG.extension` (no exemplo, `C:\Revit\Plugins`).
@@ -162,7 +163,7 @@ O JSON original e a geometria do Revit **não são modificados** por este comand
 
 ## Pré-requisitos do modelo
 
-Os comandos procuram famílias, tipos e sistemas pelo **nome**. Se o projeto usar nomes diferentes, ajuste as constantes no início dos arquivos.
+Os comandos procuram famílias, tipos, sistemas e parâmetros pelo **nome**. Se o projeto usar nomes diferentes, **não é necessário editar código Python**: basta abrir o arquivo [`config_modelo.csv`](config_modelo.csv) na raiz da extensão (no Excel ou em um editor de texto) e alterar os valores da coluna `valor`.
 
 | Comando | Precisa existir no projeto |
 |---|---|
@@ -191,6 +192,7 @@ GG.extension/
 │           ├── AjusteDePontos.pushbutton/
 │           └── TaludeDeToposolid.pushbutton/
 ├── Lib/                                         # código compartilhado entre os botões
+│   ├── config_modelo.py                         # lê config_modelo.csv (compatível com IronPython e CPython 3)
 │   ├── geom_utils.py                            # geometria 2D, constantes de esgoto
 │   ├── revit_mep.py                             # conectores, tubos, curvas, junções Y
 │   ├── ui_utils.py                              # seleção de rota, escolha de saídas
@@ -198,6 +200,7 @@ GG.extension/
 │   └── data/
 │       ├── criar_banco.py                       # cria e popula hidraulica.db
 │       └── hidraulica.db                        # gerado automaticamente (ignorado pelo Git)
+├── config_modelo.csv                            # nomes de famílias, etiquetas, sistemas e parâmetros
 └── .gitignore
 ```
 
@@ -207,7 +210,8 @@ Cada botão com várias opções segue o mesmo padrão: o `script.py` mostra o m
 
 ## Configuração
 
-Os parâmetros ficam em constantes no topo de cada arquivo. As principais:
+- **Nomes de famílias, etiquetas, sistemas e parâmetros:** edite diretamente o arquivo [`config_modelo.csv`](config_modelo.csv) (separado por `;`, compatível com Excel).
+- **Parâmetros numéricos e de comportamento:** ficam em constantes no topo de cada arquivo. Os principais:
 
 **`op2_agua_fria.py`**
 
@@ -241,3 +245,9 @@ Os parâmetros ficam em constantes no topo de cada arquivo. As principais:
 4. Envie: `git push origin minha-melhoria` e abra um Pull Request.
 
 Antes de enviar, teste o comando no Revit e confira que o `Reload` do pyRevit carrega a aba sem erros.
+
+---
+
+## Licença
+
+Este projeto está licenciado sob a **GNU General Public License v3.0 (GPLv3)** — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
